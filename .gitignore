@@ -1,0 +1,29 @@
+# Java 
+target/ 
+.classpath 
+.project 
+.settings/ 
+*.jar 
+*.war 
+*.ear 
+ECHO is on.
+# Node.js 
+node_modules/ 
+npm-debug.log* 
+yarn-debug.log* 
+yarn-error.log* 
+dist/ 
+build/ 
+ECHO is on.
+# IDE 
+.idea/ 
+*.iml 
+.vscode/ 
+ECHO is on.
+# OS 
+.DS_Store 
+Thumbs.db 
+ECHO is on.
+# Logs 
+logs/ 
+*.log 
